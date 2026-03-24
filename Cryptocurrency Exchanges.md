@@ -25,3 +25,4 @@ List of Cryptocurrency Exchanges
 |<a href="https://bitlish.com/" target="_blank" >Bitlish</a>|United Kingdom|Cryptocurrency exchange.|
 |<a href="https://www.cryptopia.co.nz/" target="_blank" >Cryptopia</a>|New Zealand|Cryptocurrency exchange & Marketplace.|
 |<a href="https://btc-alpha.com/exchange/" target="_blank" >BTC-Alpha</a>||Cryptocurrency exchange.|
+|<a href="https://bitcoinvn.io/" target="_blank" >BitcoinVN</a>|Vietnam|Vietnam's longest-running Bitcoin and cryptocurrency exchange (since 2014). Non-custodial instant exchange with Lightning Network support.|
